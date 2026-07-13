@@ -2,7 +2,7 @@ Hi there, I'm Ayush 👋
 
 Co-Founder · Policy Analyst · Political Consultant; Building toward venture philanthropy for social impact
 
-I sit at an unusual intersection: I run an early-stage home-and-living brand rooted in traditional Indian craft and rural artisan livelihoods, and I come from a public-policy background (MA in Political Science, plus six years of rigorous civil-services study). That combination — founder on the ground, analyst by training is how I think about India's biggest challenges: not as abstractions, but as problems that need evidence, capital, and someone willing to back the people solving them.
+I sit at an unusual intersection: I run an early-stage home-and-living brand rooted in traditional Indian craft and rural artisan livelihoods, and I come from a public-policy & political science background (MA in Political Science, plus six years of rigorous civil-services study). That combination — founder on the ground, analyst by training is how I think about India's biggest challenges: not as abstractions, but as problems that need evidence, capital, and someone willing to back the people solving them.
 
 I'm especially drawn to climate and environment, where I care about backing tech-first, root-cause solutions in decarbonisation and water security — the underfunded end of the market that conventional capital avoids.
 

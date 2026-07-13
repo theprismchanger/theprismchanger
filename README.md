@@ -10,9 +10,9 @@ I'm especially drawn to climate and environment, where I care about backing tech
 🔭 What I'm working on
 
 
-Building a multi-channel D2C/B2B consumer brand (Amazon, Flipkart, own web, Instagram), rural-livelihoods supply chain
-Independent sector research on India's public policy landscape through a venture-philanthropy lens
-Turning public data (NITI Aayog NDAP, India Climate & Energy Dashboard, CEEW) into decision-useful insight
+Building a multi-channel D2C/B2B consumer brand (Amazon, Flipkart, own web, Instagram), rural-livelihoods supply chain.
+Independent sector research on India's public policy landscape through a venture-philanthropy lens.
+Turning public data (NITI Aayog NDAP, India Climate & Energy Dashboard, CEEW) into decision-useful insight.
 
 
 🧰 Toolkit
